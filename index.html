@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aplicações Funcionais do TI</title>
+  <meta name="description" content="Portal de aplicações funcionais do TI para funcionários.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <p class="sobretitulo">TI · Para funcionários</p>
+      <h1>Aplicações Funcionais do TI</h1>
+      <p class="subtitulo">Ferramentas criadas pela equipe de TI para facilitar o seu dia a dia. Escolha uma aplicação e clique para abrir.</p>
+
+      <div class="busca">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="busca" type="search" placeholder="Buscar aplicação, categoria ou palavra-chave…" aria-label="Buscar aplicação">
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav id="filtros" class="filtros" aria-label="Filtrar por categoria"></nav>
+    <p id="contador" class="contador" aria-live="polite"></p>
+    <section id="grade" class="grade"></section>
+    <p id="vazio" class="vazio" hidden>Nenhuma aplicação encontrada. Tente outra busca.</p>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <span>Equipe de TI</span>
+      <span>Problemas ou sugestões? Fale com o TI.</span>
+    </div>
+  </footer>
+
+  <script src="apps.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>
